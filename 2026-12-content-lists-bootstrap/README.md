@@ -16,7 +16,7 @@ The companion PDF, [Content_Lists_with_Bootstrap.pdf](Content_Lists_with_Bootstr
 | --- | --- |
 | DNN Platform | 10.4.1 |
 | 2sxc | 21.7.0 LTS, Content App |
-| Theme | 2shine BS5 CA 5.5.0 (Bootstrap 5.3.9) |
+| Theme | 2shine BS5 CA 5.5.1 (Bootstrap 5.3.9) |
 
 Any Bootstrap 5 theme should work. `vstack` and `gap-5` need Bootstrap 5.1 or later.
 
